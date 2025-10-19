@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Sederhana</title>
+</head>
+<body>
+    <h1 id="judul">Halo Dunia!</h1>
+    <button id="ubah">Ubah Teks</button>
+
+    <script>
+        document.getElementById('ubah').addEventListener('click', function() {
+            document.getElementById('judul').innerHTML = 'Teks Berhasil Diubah!';
+            document.getElementById('judul').style.color = 'red';
+        });
+    </script>
+</body>
+</html>
